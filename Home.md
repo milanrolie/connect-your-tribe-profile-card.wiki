@@ -6,11 +6,10 @@ Door een lokale server te starten heb ik het voorbeeldvisitekaartje live op mijn
 Door kritisch te kijken naar mijn eerste visitekaartje ben ik tot de conclusie gekomen dat deze zeker een redesign nodig heeft. Hier ben ik vervolgens onderzoek naar gaan doen. Ik heb inspiratie gezocht op internet. 
 
 ## Ontwerpen
-
+In de ontwerpfase ben ik druk bezig geweest met het opzoeken van inspiratie. Ik heb meerdere websites bekeken om om mijn creatieve brein aan te zetten. Uiteindelijk ben ik in Adobe Illustrator schetsen gaan maken. Ik heb veel verschillende fonts onder elkaar gezet, kleurgebruik getest en animaties uitgeschreven. 
 
 
 ## Bouwen 
-
 
 
 ## Integreren
