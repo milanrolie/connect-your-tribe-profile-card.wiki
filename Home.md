@@ -10,12 +10,43 @@ In de ontwerpfase ben ik druk bezig geweest met het opzoeken van inspiratie. Ik 
 
 
 ## Bouwen 
+Het bouwen van deze website was erg leuk, ik kon al mijn creativiteit er in kwijt en ben los gegaan met animaties. Ik wilde graag een animatie maken die altijd door bleef gaan en voor heel lang niet hetzelfde zou blijven. Doordar ik op mijn vorige project wat kritiek had gekregen dat ik de animaties met GSAP had gedaan terwijl dat ook met CSS mogelijk was ben ik bij het intro van mijn website losgegaan met CSS animaties. De blokken heb ik door middel van deze code laten animeren. 
 
+```CSS
+@keyframes infinite-resize {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    background-color: rgb(92, 108, 255);
+  }
+
+  50% {
+    -webkit-transform: scale(2);
+    transform: scale(2);
+    background-color: rgb(239, 142, 133);
+
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+    background-color: rgb(92, 108, 255);
+
+  }
+}
+```
+
+Van dit soort animaties heb ik er erg veel toegepast in mijn website.
 
 ## Integreren
+Uiteindelijk heb ik GSAP geintegreerd om mijn overgang naar mijn nieuwe pagina te maken en alles in te laten vliegen. GSAP kun je inladen via het script hieronder.
 
+```Javascript
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+```
 
-## Testen 
+Verder heb ik mijn data ingeladen vanuit de API die door school is gemaakt. 
+
 
 
 
